@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ReferBridge — Frontend Build Workflow</title>
+<style>
+  :root{
+    --primary:#2563EB; --accent:#10B981; --dark:#0F172A;
+    --muted:#475569; --line:#E2E8F0; --light:#F8FAFC;
+  }
+  *{box-sizing:border-box;}
+  body{
+    font-family:-apple-system,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    color:var(--dark); line-height:1.55; margin:0; font-size:13px;
+  }
+  .page{max-width:820px; margin:0 auto; padding:48px 54px;}
+  h1{
+    font-size:30px; margin:0 0 4px; color:var(--primary); letter-spacing:-.5px;
+  }
+  .tagline{color:var(--muted); font-style:italic; margin:0 0 6px;}
+  .sub{color:var(--muted); font-size:12px; border-left:3px solid var(--accent);
+       padding:8px 14px; background:var(--light); border-radius:0 8px 8px 0; margin:14px 0 26px;}
+  h2{
+    font-size:19px; margin:30px 0 10px; padding-bottom:6px;
+    border-bottom:2px solid var(--line); color:var(--dark);
+  }
+  h2 .num{color:var(--primary); font-weight:800; margin-right:8px;}
+  h3{font-size:14.5px; margin:18px 0 6px; color:var(--primary);}
+  p{margin:6px 0;}
+  a{color:var(--primary); text-decoration:none;}
+  ul,ol{margin:6px 0 10px; padding-left:22px;}
+  li{margin:3px 0;}
+  code{
+    background:#EEF2FF; color:#3730A3; padding:1px 6px; border-radius:5px;
+    font-family:"SF Mono",Menlo,Consolas,monospace; font-size:11.5px;
+  }
+  pre{
+    background:var(--dark); color:#E2E8F0; padding:14px 16px; border-radius:10px;
+    overflow:auto; font-size:11px; line-height:1.5;
+    font-family:"SF Mono",Menlo,Consolas,monospace;
+  }
+  pre code{background:none; color:inherit; padding:0;}
+  table{border-collapse:collapse; width:100%; margin:12px 0; font-size:12px;}
+  th,td{border:1px solid var(--line); padding:7px 10px; text-align:left; vertical-align:top;}
+  th{background:var(--primary); color:#fff; font-weight:600;}
+  tr:nth-child(even){background:var(--light);}
+  .pill{display:inline-block; background:var(--accent); color:#fff; font-size:10px;
+        font-weight:700; padding:1px 8px; border-radius:20px; vertical-align:middle;}
+  .check li{list-style:none; margin-left:-14px;}
+  .check li::before{content:"\2610"; color:var(--primary); font-weight:700; margin-right:8px;}
+  .note{background:#FFFBEB; border:1px solid #FDE68A; border-radius:8px; padding:8px 12px;
+        font-size:11.5px; color:#92400E; margin:10px 0;}
+  footer{margin-top:34px; padding-top:14px; border-top:1px solid var(--line);
+          color:var(--muted); font-size:11px; font-style:italic;}
+  h2,h3{break-after:avoid;}
+  table,pre{break-inside:avoid;}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>ReferBridge</h1>
+  <p class="tagline">"Bridging talent to opportunity through trusted referrals."</p>
+  <p style="color:var(--muted);margin:0;">Frontend Build Workflow Document &nbsp;·&nbsp; React + JavaScript + CSS</p>
+  <div class="sub">A complete plan/workflow for building an interactive, responsive, and attractive
+  frontend inspired by <a href="https://reffconnect.com/">reffconnect.com</a> — with a
+  <b>different name</b> and a <b>slightly different context</b>.</div>
+
+  <h2><span class="num">1</span>Project Overview</h2>
+  <p><b>Platform Name:</b> ReferBridge<br>
+  <b>What it is:</b> A <b>verified referral &amp; career-growth marketplace</b>. Like Reffconnect,
+  it connects job seekers with opportunities through people-powered referrals — but the context
+  is shifted slightly.</p>
+  <table>
+    <tr><th></th><th>Reffconnect (reference)</th><th>ReferBridge (our version)</th></tr>
+    <tr><td><b>Core idea</b></td><td>Verified job referrals &amp; hiring marketplace</td><td>Verified referrals <b>+ career mentorship</b></td></tr>
+    <tr><td><b>Focus</b></td><td>India (general)</td><td>Tech, startups &amp; early-career professionals</td></tr>
+    <tr><td><b>Extra angle</b></td><td>Job matching</td><td>Referral <b>+ guidance from insiders/mentors</b></td></tr>
+    <tr><td><b>Audience</b></td><td>Job seekers, employers, referrers</td><td>Students, freshers, switchers, referrers, mentors</td></tr>
+  </table>
+  <p><b>Three user types:</b> 1) <b>Seekers</b> — looking for jobs/referrals. 2) <b>Referrers</b> —
+  employees who refer candidates. 3) <b>Mentors</b> — (our differentiator) experienced folks who guide seekers.</p>
+
+  <h2><span class="num">2</span>Tech Stack</h2>
+  <ul>
+    <li><b>React</b> (functional components + hooks) — UI library.</li>
+    <li><b>JavaScript (ES6+)</b> — logic.</li>
+    <li><b>CSS</b> — styling (CSS Modules or global + per-component CSS).</li>
+    <li><b>Vite</b> — fast dev server &amp; build tool (recommended over CRA).</li>
+    <li><b>React Router</b> — navigation (Home / About / FAQ / Contact).</li>
+    <li><b>Optional polish:</b> <code>framer-motion</code> (animations), <code>react-icons</code>, <code>AOS</code> (scroll reveal).</li>
+  </ul>
+  <div class="note">Requirement is React + JavaScript + CSS only. The optional libraries are polish — the project works without them.</div>
+
+  <h2><span class="num">3</span>Design Goals <span class="pill">Interactive · Responsive · Attractive</span></h2>
+  <ul>
+    <li><b>Responsive:</b> Mobile-first; Flexbox/Grid + media queries (480 / 768 / 1024 / 1280px).</li>
+    <li><b>Interactive:</b> Hover effects, animated buttons, scroll-reveal, accordion FAQ, sticky navbar, smooth scrolling, mobile hamburger menu.</li>
+    <li><b>Attractive:</b> Clear hierarchy, generous spacing, defined palette, good typography, hero graphic, shadowed cards.</li>
+  </ul>
+  <p><b>Color palette (distinct from Reffconnect):</b> Primary <code>#2563EB</code> · Accent <code>#10B981</code> ·
+  Dark text <code>#0F172A</code> · Light bg <code>#F8FAFC</code> · gradient blue→teal for hero/CTA.
+  <b>Typography:</b> Poppins/Inter headings, Inter/system-ui body.</p>
+
+  <h2><span class="num">4</span>Site Structure / Pages</h2>
+<pre><code>/            → Home (landing page)
+/about       → About section/page
+/faq         → FAQ section/page
+/contact     → Contact (optional)</code></pre>
+  <p>Recommended: a <b>single long landing page</b> with in-page anchor sections
+  (#home, #about, #how, #faq, #contact) — matches the reference-site feel and is simpler.</p>
+
+  <h2><span class="num">5</span>Page Sections (content plan)</h2>
+  <h3>5.1 Navbar (sticky)</h3>
+  <p>Logo "ReferBridge" + links (Home · How it Works · About · FAQ · Contact), "Get Started"/"Login" button, hamburger on mobile.</p>
+  <h3>5.2 Hero</h3>
+  <p>Headline: <i>"Get referred. Get hired. Get mentored."</i> + sub-text, two CTAs
+  (<b>Find a Referral</b>, <b>Become a Referrer</b>), hero image, trust stats.</p>
+  <h3>5.3 How It Works</h3>
+  <p>3-step cards: Create profile → Connect with referrer/mentor → Get referred &amp; hired.</p>
+  <h3>5.4 Features / Why ReferBridge</h3>
+  <p>Grid cards: Verified referrers · Mentorship support · Trusted companies · Track applications · Privacy-first.</p>
+  <h3>5.5 Categories / Companies</h3>
+  <p>Logos or chips of industries/companies (placeholder logos).</p>
+  <h3>5.6 Testimonials</h3>
+  <p>Slider/cards with seeker + referrer success stories.</p>
+  <h3>5.7 About Section <span class="pill">required</span></h3>
+  <p>Mission, the story, "what makes us different" (mentorship angle), values, animated stat counters.</p>
+  <h3>5.8 FAQ Section <span class="pill">required</span></h3>
+  <p><b>Accordion</b> (click question → answer expands). Sample questions: How does ReferBridge work? · Is it free? ·
+  How are referrers verified? · What is the mentorship feature? · Is my data safe? · How do I become a referrer/mentor?</p>
+  <h3>5.9 CTA Banner</h3>
+  <p>Full-width gradient band: "Ready to get referred? Join ReferBridge today" + button.</p>
+  <h3>5.10 Footer</h3>
+  <p>Links, social icons, copyright, contact email.</p>
+
+  <h2><span class="num">6</span>Component Breakdown (React)</h2>
+<pre><code>src/
+├── components/
+│   ├── Navbar.jsx        + Navbar.css
+│   ├── Hero.jsx          + Hero.css
+│   ├── HowItWorks.jsx    + HowItWorks.css
+│   ├── Features.jsx      + Features.css
+│   ├── Companies.jsx     + Companies.css
+│   ├── Testimonials.jsx  + Testimonials.css
+│   ├── About.jsx         + About.css
+│   ├── Faq.jsx           + Faq.css    (accordion via useState)
+│   ├── CtaBanner.jsx     + CtaBanner.css
+│   └── Footer.jsx        + Footer.css
+├── data/  (faqData.js, features.js, testimonials.js)
+├── assets/ (images, logo, illustrations)
+├── App.jsx · App.css / index.css · main.jsx</code></pre>
+  <p><b>Key interactive logic:</b> FAQ → <code>useState</code> open index toggle · Navbar → mobile menu state + scroll listener ·
+  Scroll-reveal → AOS / IntersectionObserver · Smooth scroll → CSS <code>scroll-behavior:smooth</code> + anchors.</p>
+
+  <h2><span class="num">7</span>Development Workflow (step-by-step)</h2>
+  <p><b>Phase 0 — Setup:</b> <code>npm create vite@latest referbridge -- --template react</code> → install deps →
+  optional libs → folder structure + global CSS variables.</p>
+  <p><b>Phase 1 — Skeleton:</b> Navbar + Footer (frame) → Hero (static) → routing/anchors.</p>
+  <p><b>Phase 2 — Sections:</b> HowItWorks · Features · Companies · Testimonials · <b>About</b> · <b>FAQ accordion</b> · CTA.</p>
+  <p><b>Phase 3 — Responsive:</b> media queries per component → test 375/768/1024/1440px → mobile hamburger.</p>
+  <p><b>Phase 4 — Interactivity:</b> hover/transitions → scroll-reveal → animated stat counters → cross-browser fixes.</p>
+  <p><b>Phase 5 — Finalize:</b> real content/images/logo → Lighthouse check → <code>npm run build</code>.</p>
+
+  <h2><span class="num">8</span>GitHub Workflow</h2>
+<pre><code>git init
+git add .
+git commit -m "Initial commit: ReferBridge frontend setup"
+git branch -M main
+git remote add origin https://github.com/&lt;username&gt;/referbridge.git
+git push -u origin main</code></pre>
+  <p>Add <code>.gitignore</code> (ignore <code>node_modules</code>, <code>dist</code>) · commit per phase with meaningful messages ·
+  add a <code>README.md</code>. <b>Deploy (free):</b> Vercel / Netlify (auto-deploy on push) or GitHub Pages.</p>
+
+  <h2><span class="num">9</span>Milestones / Timeline</h2>
+  <table>
+    <tr><th>Day</th><th>Goal</th></tr>
+    <tr><td>1</td><td>Setup + Navbar + Hero + Footer</td></tr>
+    <tr><td>2</td><td>How It Works + Features + Companies</td></tr>
+    <tr><td>3</td><td>About + FAQ + Testimonials + CTA</td></tr>
+    <tr><td>4</td><td>Full responsiveness + mobile menu</td></tr>
+    <tr><td>5</td><td>Animations, polish, content, deploy + GitHub push</td></tr>
+  </table>
+
+  <h2><span class="num">10</span>Deliverables Checklist</h2>
+  <ul class="check">
+    <li>Responsive on mobile / tablet / desktop</li>
+    <li>Sticky navbar + mobile hamburger menu</li>
+    <li>Hero with CTAs</li>
+    <li>How It Works + Features sections</li>
+    <li><b>About section</b> (with mentorship differentiator)</li>
+    <li><b>FAQ section</b> (accordion)</li>
+    <li>Testimonials + CTA banner + Footer</li>
+    <li>Hover/scroll animations (interactive feel)</li>
+    <li>Distinct branding (name, colors, copy) ≠ Reffconnect</li>
+    <li>Pushed to GitHub with README</li>
+  </ul>
+
+  <footer>This document is the plan only. Next step: scaffold the Vite + React project and build
+  section by section following Phase 0 → 5 above. &nbsp;·&nbsp; ReferBridge Workflow · 2026</footer>
+
+</div>
+</body>
+</html>
