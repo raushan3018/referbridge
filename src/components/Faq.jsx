@@ -14,7 +14,7 @@ export default function Faq() {
           <span className="eyebrow">FAQ</span>
           <h2 className="section-title">Questions, answered</h2>
           <p className="section-subtitle" style={{ margin: '14px 0 0' }}>
-            Everything you need to know about referrals, mentorship and how ReferBridge keeps things trustworthy.
+            Everything you need to know about referrals, mentorship and how ReferUp keeps things trustworthy.
           </p>
         </div>
 

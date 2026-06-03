@@ -1,12 +1,12 @@
 // FAQ content for the accordion section
 export const faqData = [
   {
-    question: 'How does ReferBridge work?',
+    question: 'How does ReferUp work?',
     answer:
       'Create a free profile, browse open roles, and request a referral from a verified employee at that company. You can also book a session with a mentor for resume reviews and interview prep — all in one place.',
   },
   {
-    question: 'Is ReferBridge free to use?',
+    question: 'Is ReferUp free to use?',
     answer:
       'Creating a profile and requesting referrals is completely free for seekers. Some premium mentorship sessions may be paid, but you always see the price upfront before booking.',
   },
@@ -18,7 +18,7 @@ export const faqData = [
   {
     question: 'What is the mentorship feature?',
     answer:
-      'Beyond referrals, ReferBridge connects you with experienced professionals who guide you through resumes, portfolios, and mock interviews — giving early-career folks an edge, not just a foot in the door.',
+      'Beyond referrals, ReferUp connects you with experienced professionals who guide you through resumes, portfolios, and mock interviews — giving early-career folks an edge, not just a foot in the door.',
   },
   {
     question: 'Is my personal data safe?',

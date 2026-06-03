@@ -32,7 +32,7 @@ export default function Navbar() {
       <div className="container nav__inner">
         <a href="#home" className="nav__logo" onClick={close}>
           <span className="nav__logo-mark">R</span>
-          Refer<span className="gradient-text">Bridge</span>
+          Refer<span className="gradient-text">Up</span>
         </a>
 
         <nav className={`nav__links ${open ? 'nav__links--open' : ''}`}>

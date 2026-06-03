@@ -29,7 +29,7 @@ export default function HowItWorks() {
           <span className="eyebrow">How it works</span>
           <h2 className="section-title">Three steps to your next role</h2>
           <p className="section-subtitle">
-            No more applying into a black hole. ReferBridge gets you in front of people who can actually help.
+            No more applying into a black hole. ReferUp gets you in front of people who can actually help.
           </p>
         </div>
 

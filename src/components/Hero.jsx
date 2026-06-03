@@ -17,7 +17,7 @@ export default function Hero() {
             Get referred. <br />Get hired. <span className="gradient-text">Get mentored.</span>
           </h1>
           <p className="hero__text">
-            ReferBridge connects you with verified employees who can refer you — and
+            ReferUp connects you with verified employees who can refer you — and
             mentors who help you get ready. Stop applying into the void and reach real
             people inside the companies you want.
           </p>

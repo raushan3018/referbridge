@@ -6,7 +6,7 @@ export default function CtaBanner() {
       <div className="container">
         <div className="cta__box reveal">
           <h2>Ready to get referred?</h2>
-          <p>Join ReferBridge today — find a verified referral, book a mentor, and reach the people who can actually say yes.</p>
+          <p>Join ReferUp today — find a verified referral, book a mentor, and reach the people who can actually say yes.</p>
           <form className="cta__form" onSubmit={(e) => e.preventDefault()}>
             <input type="email" placeholder="Enter your email" aria-label="Email address" required />
             <button type="submit" className="btn btn-light">Get Started Free</button>

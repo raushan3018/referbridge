@@ -1,9 +1,9 @@
-# ReferBridge 🌉
+# ReferUp 🌉
 
 > **Get referred. Get hired. Get mentored.**
 > A verified referral & career-mentorship marketplace for tech and early-career professionals — built with **React + JavaScript + CSS**.
 
-ReferBridge is a modern, fully responsive marketing/landing site. It connects job
+ReferUp is a modern, fully responsive marketing/landing site. It connects job
 seekers with **verified employee referrals** *and* **mentors** who help them get
 interview-ready — so candidates don't just get noticed, they walk in prepared.
 

@@ -61,13 +61,13 @@ export default function About() {
           <span className="eyebrow">About us</span>
           <h2 className="section-title">We believe a referral should come with a hand to hold</h2>
           <p>
-            ReferBridge started with a simple frustration: talented people were being
+            ReferUp started with a simple frustration: talented people were being
             filtered out before a human ever saw their resume. Referrals fixed the
             "getting noticed" problem — but freshers and career-switchers still walked
             in unprepared.
           </p>
           <p>
-            So we built something different. ReferBridge pairs <strong>verified referrals</strong> with
+            So we built something different. ReferUp pairs <strong>verified referrals</strong> with
             <strong> real mentorship</strong>, giving early-career professionals both the introduction
             and the guidance to actually land the role. No gatekeeping, no noise — just
             trusted people helping each other move forward.

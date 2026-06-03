@@ -1,9 +1,9 @@
 {
-  "name": "referbridge",
+  "name": "referup",
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "ReferBridge — a verified referral & career-mentorship marketplace frontend (React + Vite).",
+  "description": "ReferUp — a verified referral & career-mentorship marketplace frontend (React + Vite).",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

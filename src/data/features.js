@@ -1,4 +1,4 @@
-// "Why ReferBridge" feature cards
+// "Why ReferUp" feature cards
 export const features = [
   {
     icon: '🛡️',

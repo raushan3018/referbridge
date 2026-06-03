@@ -12,7 +12,7 @@ export default function Footer() {
       <div className="container footer__inner">
         <div className="footer__brand">
           <a href="#home" className="footer__logo">
-            <span className="footer__mark">R</span>Refer<span className="gradient-text">Bridge</span>
+            <span className="footer__mark">R</span>Refer<span className="gradient-text">Up</span>
           </a>
           <p>Get referred. Get hired. Get mentored. A verified referral &amp; mentorship marketplace for early-career talent.</p>
           <div className="footer__social">
@@ -37,7 +37,7 @@ export default function Footer() {
       </div>
 
       <div className="container footer__bottom">
-        <span>© {2026} ReferBridge. All rights reserved.</span>
+        <span>© {2026} ReferUp. All rights reserved.</span>
         <span>Made with care for job seekers everywhere.</span>
       </div>
     </footer>

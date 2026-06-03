@@ -6,7 +6,7 @@ export default function Features() {
     <section id="features" className="features section-pad">
       <div className="container">
         <div className="text-center reveal">
-          <span className="eyebrow">Why ReferBridge</span>
+          <span className="eyebrow">Why ReferUp</span>
           <h2 className="section-title">More than a job board</h2>
           <p className="section-subtitle">
             We pair trusted referrals with real mentorship — so you don't just get in the door, you walk through it ready.
