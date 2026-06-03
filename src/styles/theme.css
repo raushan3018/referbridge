@@ -1,0 +1,40 @@
+/* =====================================================================
+   ReferUp — Global Theme (single source of truth)
+   Family colours, typography and design tokens used across the WHOLE app.
+   Change a value here and it updates everywhere.
+   ===================================================================== */
+:root {
+  /* --- Brand / family colours --- */
+  --color-brand: #2563eb;          /* primary family colour */
+  --color-brand-dark: #1d4ed8;
+  --color-brand-light: #eff4ff;
+  --color-accent: #10b981;         /* secondary family colour */
+  --color-accent-dark: #059669;
+
+  /* --- Neutrals --- */
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-text-soft: #64748b;
+  --color-border: #e2e8f0;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f8fafc;
+
+  /* --- Brand gradient (used for accents only, consistently) --- */
+  --gradient-brand: linear-gradient(120deg, #2563eb 0%, #10b981 100%);
+
+  /* --- Typography --- */
+  --font-heading: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* --- Radii & shadows --- */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 10px 30px rgba(15, 23, 42, 0.08);
+
+  /* --- Layout --- */
+  --container-width: 1080px;
+  --header-height: 70px;
+  --space-section: 80px;
+}

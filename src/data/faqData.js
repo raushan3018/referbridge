@@ -1,4 +1,4 @@
-// FAQ content for the accordion section
+// Static content for the FAQ page accordion.
 export const faqData = [
   {
     question: 'How does ReferUp work?',
@@ -28,6 +28,6 @@ export const faqData = [
   {
     question: 'How do I become a referrer or mentor?',
     answer:
-      'Click "Become a Referrer", verify your work email, and set your availability. Mentors complete a short profile describing their expertise. Once approved, you start receiving requests from seekers.',
+      'Open your profile settings, verify your work email, and set your availability. Mentors complete a short profile describing their expertise. Once approved, you start receiving requests from seekers.',
   },
 ]

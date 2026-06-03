@@ -1,9 +1,10 @@
 import { useEffect } from 'react'
 
 // Adds `.is-visible` to every `.reveal` element as it scrolls into view.
-export function useScrollReveal() {
+// Re-runs whenever `deps` change (e.g. on route change) so each page animates.
+export function useScrollReveal(deps = []) {
   useEffect(() => {
-    const els = document.querySelectorAll('.reveal')
+    const els = document.querySelectorAll('.reveal:not(.is-visible)')
     if (!('IntersectionObserver' in window)) {
       els.forEach((el) => el.classList.add('is-visible'))
       return
@@ -21,5 +22,6 @@ export function useScrollReveal() {
     )
     els.forEach((el) => observer.observe(el))
     return () => observer.disconnect()
-  }, [])
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, deps)
 }

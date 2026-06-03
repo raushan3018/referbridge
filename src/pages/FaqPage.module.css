@@ -1,0 +1,21 @@
+.hero {
+  padding: 72px 0 48px;
+  text-align: center;
+  background:
+    radial-gradient(60% 70% at 50% 0%, rgba(37, 99, 235, 0.08), transparent 70%);
+}
+.title {
+  font-size: clamp(2.1rem, 5vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+.lead {
+  margin: 18px auto 0;
+  font-size: 1.12rem;
+  color: var(--color-text-muted);
+  max-width: 560px;
+}
+.body {
+  max-width: 760px;
+  padding-bottom: var(--space-section);
+}

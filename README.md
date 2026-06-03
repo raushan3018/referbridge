@@ -1,110 +1,89 @@
-# ReferUp 🌉
+# ReferUp — Mission & FAQ
 
-> **Get referred. Get hired. Get mentored.**
-> A verified referral & career-mentorship marketplace for tech and early-career professionals — built with **React + JavaScript + CSS**.
+A focused two-page React app built for the assignment: a **Mission page** and a
+**FAQ page**. Built with **React + JavaScript + CSS**, using React Router for
+navigation and CSS Modules for scoped, production-grade styling.
 
-ReferUp is a modern, fully responsive marketing/landing site. It connects job
-seekers with **verified employee referrals** *and* **mentors** who help them get
-interview-ready — so candidates don't just get noticed, they walk in prepared.
-
-*(This is a frontend project inspired by referral marketplaces, with its own brand,
-copy and a distinct "referrals + mentorship" positioning.)*
+> Scope is intentionally limited to the **two assigned pages** (Mission + FAQ).
+> A minimal navbar and footer exist only to navigate between them — there is no
+> landing page, hero, testimonials, or CTA sections.
 
 ---
 
-## ✨ Features
+## ✨ What's included
 
-- **Fully responsive** — mobile-first, works from 320px phones to large desktops.
-- **Sticky navbar** with scroll shadow + animated **mobile hamburger menu**.
-- **Hero** with gradient background, floating cards and CTAs.
-- **How It Works**, **Why Us** feature grid, and a **logo strip** of companies.
-- **About** section with **animated count-up stats** (triggered on scroll).
-- **Testimonials** carousel (prev/next + dots).
-- **FAQ accordion** (smooth expand/collapse, one open at a time).
-- **CTA banner** with email capture + rich **footer**.
-- **Scroll-reveal animations** via `IntersectionObserver`, with
-  `prefers-reduced-motion` support.
-- No heavy UI libraries — just **React + plain CSS** (custom properties / design tokens).
+- **Mission page** (`/mission`, also the index route) — mission statement, the story,
+  and core values.
+- **FAQ page** (`/faq`) — a reusable accordion (one panel open at a time, smooth
+  expand/collapse).
+- **Shared layout** — minimal sticky navbar (with responsive hamburger menu) + footer.
+- **One global theme** — all colours and fonts come from a single
+  `src/styles/theme.css` (the "family" palette), so the look is consistent everywhere.
+- Subtle scroll-reveal animations with `prefers-reduced-motion` support.
 
 ---
 
 ## 🧱 Tech Stack
 
-- [React 18](https://react.dev/) (functional components + hooks)
+- [React 18](https://react.dev/) + [React Router 6](https://reactrouter.com/)
 - [Vite](https://vitejs.dev/) (dev server + build)
-- Plain **CSS** with CSS variables, Flexbox & Grid
-- Google Fonts: Poppins + Inter
+- **CSS Modules** for component-scoped styles
+- Global design tokens (CSS custom properties)
+- Google Fonts: Poppins (headings) + Inter (body)
+
+---
+
+## 📁 Project Structure (production standard)
+
+```
+src/
+├── main.jsx                      # entry — mounts router + global styles
+├── App.jsx                       # route definitions (Mission + FAQ)
+├── assets/                       # static assets
+├── styles/
+│   ├── theme.css                 # ★ single source of truth: family colours + fonts
+│   └── global.css                # resets, base styles, shared utilities
+├── components/
+│   ├── layout/                   # app shell
+│   │   ├── Layout.jsx  + .module.css
+│   │   ├── Navbar.jsx  + .module.css
+│   │   └── Footer.jsx  + .module.css
+│   └── ui/                       # reusable UI primitives
+│       └── Accordion.jsx + .module.css
+├── pages/                        # one folder-level component per route
+│   ├── MissionPage.jsx + .module.css
+│   └── FaqPage.jsx     + .module.css
+├── data/
+│   └── faqData.js                # FAQ content (separated from UI)
+└── hooks/
+    └── useScrollReveal.js        # reusable scroll-reveal hook
+```
+
+**Why this layout:** routes live in `pages/`, reusable pieces in `components/`
+(split into `layout/` and `ui/`), all theming centralised in `styles/`, and content
+(`data/`) kept separate from presentation — a standard, scalable React structure.
+
+---
+
+## 🎨 Theming
+
+All colours and fonts are defined once in **`src/styles/theme.css`** as CSS variables
+(e.g. `--color-brand`, `--font-heading`). Components reference these tokens only — change
+a value there and it updates across the entire app, keeping the family palette consistent.
 
 ---
 
 ## 🚀 Getting Started
 
 ```bash
-# 1. Install dependencies
 npm install
-
-# 2. Start the dev server
-npm run dev
-# open the printed localhost URL
-
-# 3. Production build
-npm run build
-
-# 4. Preview the production build
-npm run preview
+npm run dev       # start dev server
+npm run build     # production build
+npm run preview   # preview the build
 ```
-
----
-
-## 📁 Project Structure
-
-```
-referbridge/
-├── index.html
-├── vite.config.js
-├── public/
-│   └── favicon.svg
-└── src/
-    ├── main.jsx
-    ├── App.jsx
-    ├── index.css            # global styles + design tokens
-    ├── hooks/
-    │   └── useScrollReveal.js
-    ├── data/
-    │   ├── faqData.js
-    │   ├── features.js
-    │   └── testimonials.js
-    └── components/
-        ├── Navbar.jsx / .css
-        ├── Hero.jsx / .css
-        ├── Companies.jsx / .css
-        ├── HowItWorks.jsx / .css
-        ├── Features.jsx / .css
-        ├── About.jsx / .css
-        ├── Testimonials.jsx / .css
-        ├── Faq.jsx / .css
-        ├── CtaBanner.jsx / .css
-        └── Footer.jsx / .css
-```
-
----
-
-## 🎨 Customizing
-
-- **Colors / fonts:** edit the CSS variables at the top of `src/index.css`.
-- **FAQ / features / testimonials:** edit the arrays in `src/data/`.
-- **Company logos:** edit the list in `src/components/Companies.jsx`.
-
----
-
-## 📦 Deploy
-
-Works out of the box on **Vercel** or **Netlify** — import the repo and it auto-detects
-Vite. For **GitHub Pages**, set `base: '/referbridge/'` in `vite.config.js` and deploy
-the `dist/` folder.
 
 ---
 
 ## 📄 License
 
-MIT — free to use and adapt.
+MIT
